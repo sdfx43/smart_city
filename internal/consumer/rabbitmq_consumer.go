@@ -26,12 +26,12 @@ func NewRabbitMQConsumer(url, queueName string) (*RabbitMQConsumer, error) {
 	}
 
 	_, err = ch.QueueDeclare(
-		queueName,
-		true,
-		false,
-		false,
-		false,
-		nil,
+		queueName, // name
+		true,      // durable
+		false,     // delete when unused
+		false,     // exclusive
+		false,     // no-wait
+		nil,       // arguments
 	)
 	if err != nil {
 		ch.Close()
@@ -48,13 +48,13 @@ func NewRabbitMQConsumer(url, queueName string) (*RabbitMQConsumer, error) {
 
 func (c *RabbitMQConsumer) StartConsuming() error {
 	msgs, err := c.channel.Consume(
-		c.queue,
-		"",
-		true,
-		false,
-		false,
-		false,
-		nil,
+		c.queue, // queue
+		"",      // consumer
+		true,    // auto-ack
+		false,   // exclusive
+		false,   // no-local
+		false,   // no-wait
+		nil,     // args
 	)
 	if err != nil {
 		return fmt.Errorf("failed to register a consumer: %w", err)

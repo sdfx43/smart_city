@@ -4,8 +4,8 @@ import (
 	"log"
 	"net/http"
 
-	"smart_city/internal/domain"
-	"smart_city/internal/usecase"
+	"CleverCity/internal/domain"
+	"CleverCity/internal/usecase"
 
 	"github.com/gin-gonic/gin"
 )

@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"log"
 
-	"smart_city/internal/domain"
-	"smart_city/internal/repository"
+	"CleverCity/internal/domain"
+	"CleverCity/internal/repository"
 )
 
 type MessageUseCase interface {

@@ -6,10 +6,10 @@ import (
 	"os/signal"
 	"syscall"
 
-	"smart_city/internal/consumer"
-	httpHandler "smart_city/internal/handler/http"
-	"smart_city/internal/repository"
-	"smart_city/internal/usecase"
+	"CleverCity/internal/consumer"
+	httpHandler "CleverCity/internal/handler/http"
+	"CleverCity/internal/repository"
+	"CleverCity/internal/usecase"
 
 	"github.com/gin-gonic/gin"
 )

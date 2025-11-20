@@ -1,4 +1,4 @@
-module smart_city
+module CleverCity
 
 go 1.25
 
