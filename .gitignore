@@ -1,0 +1,7 @@
+.idea/
+*.exe
+*.out
+clevercity
+smart_city
+.env
+.DS_Store
